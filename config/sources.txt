@@ -2,7 +2,7 @@
 # 以 # 开头的行会被忽略（死链会自动被加上 # [DEAD] 标记）
 
 # [DEAD] http://202.140.142.145:40207/zhibo/iptv.txt
-https://ghfast.top/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt
+# [DEAD] https://ghfast.top/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt
 https://raw.githubusercontent.com/q1017673817/iptvz/refs/heads/main/zubo.txt
 https://gh-proxy.org/https://raw.githubusercontent.com/jn950/live/main/tv/pllive.txt
 https://gh-proxy.org/https://raw.githubusercontent.com/jn950/live/main/tv/holive.m3u
